@@ -1,6 +1,17 @@
 # GOW3 Stats Editor
+<img width="1393" height="615" alt="image" src="https://github.com/user-attachments/assets/7eb2a467-6a4d-4457-bcb4-2a8cc0204e27" />
 
 Stat editor for the Gears of War 3 `PlayerStorage.dat`.
+
+## How to use
+
+1. Open the exe
+2. Load the PlayerStorage.dat
+3. Select a profile XUID
+4. Edit the Data ( /!\ Do not edit what you don't recognize )
+    - Search and select an Entry
+    - Edit the value down below
+5. Save
 
 ## Files
 
